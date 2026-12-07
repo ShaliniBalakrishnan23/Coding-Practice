@@ -33,25 +33,25 @@ Network Devices
 These devices help computers communicate with each other.
 
 1. Router
-Connects different networks and forwards data packets between them.
-Example: A Wi-Fi router connects your home network to the internet.
+   -Connects different networks and forwards data packets between them.
+   -Example: A Wi-Fi router connects your home network to the internet.
 
 2. Switch
-Connects multiple devices within a LAN and forwards data to the intended device using MAC addresses.
+   -Connects multiple devices within a LAN and forwards data to the intended device using MAC addresses.
 
 3. Hub
-Connects multiple devices in a network and broadcasts incoming data to all connected ports.
+   -Connects multiple devices in a network and broadcasts incoming data to all connected ports.
 
 4. Modem
-Converts signals to enable communication between your network and the internet service provider.
+   -Converts signals to enable communication between your network and the internet service provider.
 
 5. Repeater
-Regenerates network signals to extend their transmission distance.
+   -Regenerates network signals to extend their transmission distance.
 
 IP Address:
-An IP (Internet Protocol) address is a unique logical address assigned to a device on an IP network to identify and communicate with it.
+-An IP (Internet Protocol) address is a unique logical address assigned to a device on an IP network to identify and communicate with it.
 
-Example: 192.168.1.10
+-Example: 192.168.1.10
 
 There are two main versions:
 
@@ -59,6 +59,7 @@ IPv4:
 - Uses 32 bits.
 - Written in four decimal numbers separated by dots.
 - Example: 192.168.1.1
+  
 IPv6:
 - Uses 128 bits.
 - Written in hexadecimal format.
