@@ -1,73 +1,100 @@
-INTRODUCTION TO NETWORKING
 
-Computer Networking:
-  Computer networking is the process of connecting two or more computers or devices to share information, resources, and services.
+# Software Testing - Basics
 
-Advantages of Networking:
-1. Resource sharing – Sharing printers, files, and other devices.
-2. Communication – Sending emails, messages, and files.
-3. Data sharing – Transferring information between computers.
-4. Centralized management – Managing data and resources from a central location.
+## 1. Introduction to Software Testing
+Software Testing is the process of verifying and validating a software application to ensure that it works as expected and meets the specified requirements.
 
-Types of Networks:
-1. LAN (Local Area Network)
-Connects computers within a small geographical area.
-Example: Computers connected within an office, home, or college lab.
+- **QA (Quality Assurance):** Focuses on preventing defects by improving processes.
+- **QC (Quality Control):** Focuses on checking product quality.
+- **Testing:** Identifies defects in the software.
 
-2. MAN (Metropolitan Area Network)
-Connects multiple LANs across a city or large campus.
-Example: A network connecting different branches of a company within a city.
+## 2. Types of Software Testing
 
-3. WAN (Wide Area Network)
-Connects networks across large geographical areas, such as countries and continents.
-Example: The Internet.
+### Functional Testing
+Checks whether the application's features work according to the requirements.
 
-Internet:
- The Internet is a global network of interconnected computer networks that allows devices worldwide to communicate and exchange information.
+Examples:
+- Unit Testing
+- Integration Testing
+- System Testing
+- Acceptance Testing
+- Smoke Testing
+- Sanity Testing
+- Regression Testing
 
-Intranet:
- An intranet is a private network used within an organization to share information and resources.
- Example: An employee portal accessible only to employees of a company.
+### Non-Functional Testing
+Checks how well the application performs.
 
-Network Devices
-These devices help computers communicate with each other.
+Examples:
+- Performance Testing
+- Load Testing
+- Stress Testing
+- Security Testing
+- Usability Testing
+- Compatibility Testing
+- Reliability Testing
 
-1. Router
-   -Connects different networks and forwards data packets between them.
-   -Example: A Wi-Fi router connects your home network to the internet.
+## 3. Manual Testing vs Automation Testing
 
-2. Switch
-   -Connects multiple devices within a LAN and forwards data to the intended device using MAC addresses.
+- **Manual Testing:** Testers execute test cases manually without automation scripts.
+- **Automation Testing:** Uses tools and scripts to execute test cases automatically.
 
-3. Hub
-   -Connects multiple devices in a network and broadcasts incoming data to all connected ports.
+Common tools: Selenium, PyTest, Postman and JMeter.
 
-4. Modem
-   -Converts signals to enable communication between your network and the internet service provider.
+## 4. Levels of Software Testing
 
-5. Repeater
-   -Regenerates network signals to extend their transmission distance.
+- **Unit Testing:** Tests individual functions or components.
+- **Integration Testing:** Checks interaction between different modules.
+- **System Testing:** Tests the complete application.
+- **Acceptance Testing:** Verifies whether the application meets user and business requirements.
 
-IP Address:
--An IP (Internet Protocol) address is a unique logical address assigned to a device on an IP network to identify and communicate with it.
+## 5. Important Testing Types
 
--Example: 192.168.1.10
+- **Smoke Testing:** Checks whether the basic functionalities of a new build work.
+- **Sanity Testing:** Checks whether a specific change or bug fix works correctly.
+- **Regression Testing:** Ensures that new code changes do not affect existing functionalities.
 
-There are two main versions:
+## 6. Important Testing Concepts
 
-IPv4:
-- Uses 32 bits.
-- Written in four decimal numbers separated by dots.
-- Example: 192.168.1.1
-  
-IPv6:
-- Uses 128 bits.
-- Written in hexadecimal format.
-- Example: 2001:db8::1
+- **Test Case:** A set of steps, inputs and expected results used to verify a feature.
+- **Test Scenario:** A high-level situation or functionality to be tested.
+- **Bug/Defect:** An error that causes the application to behave incorrectly.
+- **Expected Result:** The outcome that should occur.
+- **Actual Result:** The outcome obtained during testing.
+- **Severity:** How serious a defect is.
+- **Priority:** How urgently a defect should be fixed.
 
-MAC Address:
-MAC (Media Access Control) address is a hardware address associated with a network interface.
+## 7. Testing Approaches
 
-Example: 00:1A:2B:3C:4D:5E
-- IP address identifies a device logically on an IP network.
-- MAC address identifies a network interface at the data link layer.
+- **Black Box Testing:** Tests functionality without knowing the internal code.
+- **White Box Testing:** Tests internal code, logic and execution paths.
+- **Gray Box Testing:** Tests functionality with partial knowledge of internal implementation.
+
+## 8. Bug Life Cycle
+
+The Bug Life Cycle describes the stages a defect goes through from identification to closure.
+
+**New → Assigned → Open → Fixed → Retest → Verified → Closed**
+
+If the issue still exists after fixing, the defect is reopened.
+
+## 9. Software Testing Life Cycle (STLC)
+
+STLC is a sequence of activities performed by the testing team to ensure software quality.
+
+### Six Phases of STLC
+
+1. **Requirement Analysis:** Understand requirements and identify what needs to be tested.
+2. **Test Planning:** Decide testing strategy, resources, tools and schedule.
+3. **Test Case Development:** Prepare test scenarios, test cases and test data.
+4. **Test Environment Setup:** Configure the hardware, software and tools required for testing.
+5. **Test Execution:** Execute test cases, compare actual and expected results, and report defects.
+6. **Test Cycle Closure:** Prepare test reports, analyze results and document lessons learned.
+
+### Requirement Traceability Matrix (RTM)
+RTM maps software requirements to their corresponding test cases to ensure complete test coverage.
+
+## 10. SDLC vs STLC
+
+- **SDLC (Software Development Life Cycle):** Focuses on designing and developing software.
+- **STLC (Software Testing Life Cycle):** Focuses on planning, executing and completing software testing activities.
