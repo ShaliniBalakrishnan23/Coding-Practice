@@ -13,14 +13,16 @@
 2) PROBLEM STATEMENT:
    Create a sequence of length n where:
       -Odd positions contain increasing positive integers
+
       -Even positions contain decreasing negative integers
+
    Example:
      Input: n = 6
      Output: [1, -1, 2, -2, 3, -3]
 
    ![Sequence_Generation](Sequence_gen.png)
 
-3) PROBLEM STATEMENT:
+4) PROBLEM STATEMENT:
    You are given a list of N numbers a1, a2, ... , an. For each element at position i (1 ≤ i < N), we define Left(i) and Right(i) as:
    Left(i) = closest index j such that j < i and aj > ai. If no such j exists then Left(i) = O.
    Right(i) = closest index k such that k > i and ak > ai. If no such k exists then Right(i) = O.
