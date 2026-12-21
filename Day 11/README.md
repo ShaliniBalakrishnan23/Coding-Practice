@@ -12,8 +12,8 @@
 
 2) PROBLEM STATEMENT:
    Create a sequence of length n where:
-      Odd positions contain increasing positive integers
-      Even positions contain decreasing negative integers
+      -Odd positions contain increasing positive integers
+      -Even positions contain decreasing negative integers
    Example:
      Input: n = 6
      Output: [1, -1, 2, -2, 3, -3]
