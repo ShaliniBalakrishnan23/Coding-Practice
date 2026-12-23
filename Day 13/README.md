@@ -8,4 +8,4 @@
 2) PROBLEM STATEMENT:
    Merge two sorted arrays into one sorted array
 
-   ![MergeSortedArrays](MergeSortedArrays.png)
+   ![MergeSortedArrays](MergeSortedArray.png)
