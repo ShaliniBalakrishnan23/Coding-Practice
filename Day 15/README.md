@@ -1,6 +1,6 @@
 1) TERNARY SEARCH:
 
-   ![Ternary_Search](Ternary.png)
+   ![Ternary_Search](ternary.png)
 
 2) Remove Duplicates:
    Given a sorted array, remove duplicates in-place and return new length using two pointers
